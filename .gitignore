@@ -19,6 +19,9 @@ user-data/
 browser-profile/
 
 # Runtime artifacts
+__pycache__/
+*.pyc
+*.pyo
 *.log
 *.tmp
 artifacts/
