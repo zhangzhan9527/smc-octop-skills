@@ -1,0 +1,26 @@
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+auth/
+cookies/
+storage-state/
+user-data/
+browser-profile/
+
+# Runtime artifacts
+*.log
+*.tmp
+artifacts/
+screenshots/
+downloads/
